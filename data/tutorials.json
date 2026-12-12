@@ -1,0 +1,120 @@
+{
+  "updated": "2026-12-12",
+  "guides": [
+    {
+      "id": "email-aliases",
+      "category": "emails",
+      "badge": "Stops hashed-email leaks",
+      "title": "Use a unique email alias for every newsletter or signup",
+      "why": "Ad networks turn your email into a SHA-256 or MD5 hash to recognize you across sites — sometimes as soon as you leave a form box, before clicking Submit.",
+      "steps": [
+        "Keep one private email strictly for banking, government, and close contacts.",
+        "Use a unique alias (e.g. a built-in Hide My Email / alias tool or +tag) for every store, newsletter, or free account.",
+        "If spam or a tracker leak shows up later, you immediately know which single company shared it and can disable that alias."
+      ],
+      "limit": "Breaks cross-site hash matching because every site gets a different hash, though the site itself still sees the alias you type.",
+      "source_label": "FTC & NAI guidance on hashed emails",
+      "source_url": "https://consumer.ftc.gov/articles/how-websites-and-apps-collect-and-use-your-information"
+    },
+    {
+      "id": "firefox-strict",
+      "category": "trackers",
+      "badge": "Stops cross-site cookies",
+      "title": "Isolate site cookies (Firefox Strict + Total Cookie Protection)",
+      "why": "Total Cookie Protection puts each website's cookies into a separate jar so trackers cannot link what you read on Site A with Site B.",
+      "steps": [
+        "In Firefox, open Settings -> Privacy & Security -> select Strict (blocks tracking content in all windows, plus fingerprinters and cross-site cookies).",
+        "If a checkout or login breaks under Strict, click the Shield icon beside the address bar to toggle protection off only for that one site."
+      ],
+      "limit": "Does not hide your IP address or stop details you type directly into a form.",
+      "source_label": "Mozilla Enhanced Tracking Protection",
+      "source_url": "https://support.mozilla.org/"
+    },
+    {
+      "id": "chrome-ad-privacy",
+      "category": "trackers",
+      "badge": "Browser settings",
+      "title": "Lock down Chrome third-party cookies & Ad Privacy",
+      "why": "Default browser settings often favour ad measurement over privacy; turning off third-party cookies and Ad Topics cuts passive profiling.",
+      "steps": [
+        "Open Chrome Settings -> Privacy and security -> Third-party cookies -> Block third-party cookies.",
+        "Open Ad privacy (in the same Privacy and security menu) and switch off Ad topics, Site-suggested ads, and Ad measurement.",
+        "Use separate browser profiles (or Guest/Incognito) when shopping vs logging into sensitive accounts."
+      ],
+      "limit": "Incognito clears local cookies when closed, but does not hide activity from the sites you visit, your ISP, or fingerprinting scripts.",
+      "source_label": "OPC tips on browser settings",
+      "source_url": "https://www.priv.gc.ca/en/privacy-topics/your-privacy-rights/"
+    },
+    {
+      "id": "blocker-gpc",
+      "category": "trackers",
+      "badge": "Blocks beacons + sends GPC",
+      "title": "Block tracker scripts and broadcast Global Privacy Control (GPC)",
+      "why": "Content blockers stop third-party scripts from loading at all, while Global Privacy Control sends an automatic Sec-GPC: 1 signal telling sites not to sell or share data.",
+      "steps": [
+        "Install a trusted tracker blocker (uBlock Origin on Firefox, or Privacy Badger / content blocker).",
+        "Enable Global Privacy Control: built into Brave, DuckDuckGo, Firefox, and Edge settings; add Privacy Badger or a GPC extension on Chrome.",
+        "Test whether your browser is sending the signal at globalprivacycontrol.org."
+      ],
+      "limit": "Blockers cannot stop first-party scripts hosted on the site's own domain, and some sites ignore GPC where law does not require honouring it.",
+      "source_label": "Global Privacy Control",
+      "source_url": "https://globalprivacycontrol.org/"
+    },
+    {
+      "id": "dark-patterns",
+      "category": "emails",
+      "badge": "Spotting consent traps",
+      "title": "Reject deceptive cookie banners and unnecessary form fields",
+      "why": "The Office of the Privacy Commissioner of Canada (OPC) warns that manipulative consent banners highlight 'Accept All' while hiding reject options.",
+      "steps": [
+        "Look past the bright Accept button for 'Manage preferences' or 'Reject all' before continuing.",
+        "Leave optional fields blank (middle name, phone number, postal code, birth date) unless strictly needed for delivery or identity.",
+        "Watch out for 'Sign in with Google/Facebook' convenience buttons when a plain alias email works — SSO links your visit back to that provider."
+      ],
+      "limit": "Some sites still load analytics before you interact with the banner, which Trail's runner records under consent=none.",
+      "source_label": "OPC guidance on deceptive design",
+      "source_url": "https://www.priv.gc.ca/"
+    },
+    {
+      "id": "fingerprinting-mobile",
+      "category": "device",
+      "badge": "Device & fingerprinting",
+      "title": "Test browser fingerprinting and turn off mobile Ad IDs",
+      "why": "Fingerprinting combines screen size, timezone, fonts, and GPU quirks to identify your browser without cookies; mobile apps use Advertising IDs the same way.",
+      "steps": [
+        "Run EFF's Cover Your Tracks test (coveryourtracks.eff.org) to see if your browser blocks invisible trackers and blends in.",
+        "Avoid installing dozens of niche extensions or custom themes that make your browser fingerprint unique.",
+        "On iPhone: Settings -> Privacy & Security -> Tracking -> turn off Allow Apps to Request to Track. On Android: Settings -> Privacy -> Ads -> Delete advertising ID.",
+        "Set Location access on mobile apps to 'While Using' or 'Never' unless navigation genuinely requires it."
+      ],
+      "limit": "Fingerprinting is hard to eliminate completely without standardized browsers (like Tor or Mullvad); test your setup rather than tweaking random flags.",
+      "source_label": "EFF Cover Your Tracks",
+      "source_url": "https://coveryourtracks.eff.org/"
+    },
+    {
+      "id": "audit-and-ask",
+      "category": "cleanup",
+      "badge": "Check & exercise rights",
+      "title": "Check past exposure and use your 30-day PIPEDA access right",
+      "why": "Blockers protect future browsing, not data already collected by data brokers or exposed in old breaches.",
+      "steps": [
+        "Check if your email appeared in past data breaches at haveibeenpwned.com (free; checks breaches only, removes nothing).",
+        "Search your own name in quotes on search engines (e.g. \"First Last\" Toronto) to see which people-search directories index you.",
+        "When opting out of a broker, only confirm old info they already show — never hand over a new phone number or current address.",
+        "Use Trail's Directory and Checkup & Letter tab to send a PIPEDA access request; companies in Canada must reply within 30 days, or you can file an OPC complaint."
+      ],
+      "limit": "Under PIPEDA, companies must tell you what they hold and let you withdraw marketing consent, though credit files and legal records have exemptions.",
+      "source_label": "OPC complaint & access guide",
+      "source_url": "https://www.priv.gc.ca/en/report-a-concern/"
+    }
+  ],
+  "checklist": [
+    { "id": "chk-alias", "label": "Use a separate alias email for newsletters and shopping" },
+    { "id": "chk-cookies", "label": "Block third-party cookies (or enable Firefox Strict)" },
+    { "id": "chk-gpc", "label": "Turn on a tracker blocker + Global Privacy Control (GPC)" },
+    { "id": "chk-banners", "label": "Reject non-essential cookies instead of clicking Accept All" },
+    { "id": "chk-mobile", "label": "Disable iOS App Tracking or delete Android Advertising ID" },
+    { "id": "chk-location", "label": "Restrict app Location permissions to While Using / Never" },
+    { "id": "chk-pipeda", "label": "Check breaches (HIBP) and send PIPEDA requests for brokers" }
+  ]
+}

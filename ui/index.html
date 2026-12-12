@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>Trail — Know who gets your data</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="#home" data-nav="home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          Trail
+          <span class="brand-sub">Know who gets your data</span>
+        </span>
+      </a>
+
+      <nav class="nav-bar" aria-label="Primary sections" role="tablist">
+        <button type="button" class="nav-tab" role="tab" data-tab="home" aria-selected="true">Home</button>
+        <button type="button" class="nav-tab" role="tab" data-tab="test" aria-selected="false">Live Test</button>
+        <button type="button" class="nav-tab" role="tab" data-tab="directory" aria-selected="false">Directory</button>
+        <button type="button" class="nav-tab" role="tab" data-tab="letter" aria-selected="false">Checkup &amp; Letter</button>
+        <button type="button" class="nav-tab" role="tab" data-tab="tutorials" aria-selected="false">Tutorials</button>
+      </nav>
+
+      <span class="site-badge" id="server-badge">Checking local server...</span>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. HOME (LANDING) -->
+      <section class="view is-active" id="view-home" data-view="home" aria-labelledby="home-title">
+        <div class="home-hero">
+          <div>
+            <p class="kicker">AI for Digital Rights &middot; Toronto</p>
+            <h1 id="home-title">Know who gets your data.</h1>
+            <p class="lede">
+              Trail sends a made-up Torontonian through websites, watches every outgoing request — even when an email
+              is hashed into a code — and pairs each receiver with its real Canadian opt-out or PIPEDA access route.
+            </p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" data-goto="test">Open live test &rarr;</button>
+              <button type="button" class="btn" data-goto="directory">Browse broker directory</button>
+            </div>
+            <p class="muted" style="margin-top: 12px;">Or open <a href="/mockup/index.html">Maedeh&rsquo;s static design mockup</a>.</p>
+          </div>
+
+          <aside class="hero-diagram" aria-label="Example evidence chain">
+            <p class="kicker">Evidence chain</p>
+            <div class="diagram-step">
+              <span>01 Website visited</span>
+              <span class="diagram-tag">Observed</span>
+            </div>
+            <div class="diagram-step">
+              <span>02 Receiving domain</span>
+              <span class="diagram-tag">Observed</span>
+            </div>
+            <div class="diagram-step">
+              <span>03 Company</span>
+              <span class="diagram-tag">Sourced</span>
+            </div>
+            <div class="diagram-step">
+              <span>04 Opt-out / access route</span>
+              <span class="diagram-tag">Sourced</span>
+            </div>
+            <div class="diagram-step">
+              <span>05 Stored or sold?</span>
+              <span class="diagram-tag">Unverified</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="banner" role="note">
+          <strong>Made-up data only — never enter real personal information.</strong>
+          Trail proves details were <em>sent to</em> a domain. Whether a company stored or sold them stays unverified until you ask via a 30-day PIPEDA request.
+        </div>
+
+        <section class="card" aria-labelledby="how-heading">
+          <h2 id="how-heading">How one test works</h2>
+          <p class="muted">Four local steps on this computer — no accounts created, no forms submitted on real sites.</p>
+          <div class="flat-steps">
+            <div>
+              <span class="flat-step-num">01 / TURN ON SNIFFER</span>
+              <h3>Arm request watching</h3>
+              <p class="muted">Just like turning on a browser extension, enable request capture before browsing starts.</p>
+            </div>
+            <div>
+              <span class="flat-step-num">02 / LAUNCH CHECK</span>
+              <h3>Browse as a made-up persona</h3>
+              <p class="muted">Chrome visits allowlisted pages and tests newsletter inputs for plain or hashed email leaks.</p>
+            </div>
+            <div>
+              <span class="flat-step-num">03 / ACT ON EVIDENCE</span>
+              <h3>Opt out or send a letter</h3>
+              <p class="muted">Match each receiving domain to Tucker&rsquo;s Canadian broker list and generate a 30-day PIPEDA letter.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 2. LIVE TEST (SNIFFER + BROWSE VISUALIZER + EVIDENCE) -->
+      <section class="view" id="view-test" data-view="test" aria-labelledby="test-title">
+        <p class="kicker">Interactive runner</p>
+        <h1 id="test-title">Turn on the sniffer and launch a browsing check</h1>
+        <p class="lede">
+          Arm the local request sniffer just as you would enable a browser extension, then launch an automated check to watch sites load and evidence build live.
+        </p>
+
+        <div class="banner" role="note" id="offline-banner" hidden>
+          <strong>Local server is not running.</strong>
+          Live browsing is disabled when opened as a static file. Start <code>python checker/app.py</code> to enable live runs.
+        </div>
+
+        <section class="card" aria-labelledby="sniffer-heading">
+          <div class="sniffer-bar">
+            <div>
+              <h2 id="sniffer-heading">Step 1: Arm request sniffer</h2>
+              <p class="muted">Watches outgoing URLs, headers, and bodies for plain, URL-encoded, base64, MD5, SHA-1, and SHA-256 leaks.</p>
+            </div>
+            <button type="button" class="switch-btn" id="sniffer-toggle" role="switch" aria-checked="false">
+              <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+              <span id="sniffer-label">Turn on request sniffer</span>
+            </button>
+          </div>
+
+          <div class="control-grid">
+            <div class="flat-panel">
+              <div class="row-head">
+                <span class="chain-label">Made-up persona for this check</span>
+                <button type="button" class="btn btn-sm" id="btn-new-persona">New persona</button>
+              </div>
+              <dl class="persona-grid" id="persona-details">
+                <div><dt>Name</dt><dd id="p-name">Sam Rivera</dd></div>
+                <div><dt>Email</dt><dd id="p-email">loading...</dd></div>
+                <div><dt>Username</dt><dd id="p-username">loading...</dd></div>
+                <div><dt>Phone</dt><dd id="p-phone">loading...</dd></div>
+                <div><dt>Address</dt><dd id="p-address">Toronto, ON M5V 0A1</dd></div>
+                <div><dt>DOB &middot; ID</dt><dd id="p-dob">1991-04-17</dd></div>
+              </dl>
+              <p class="muted" id="persona-meta">Canaries checked as plain, URL-encoded, base64, MD5, SHA-1, SHA-256. Zero real details.</p>
+            </div>
+
+            <div class="flat-panel">
+              <label for="run-mode" class="chain-label">Step 2: Choose site or batch to check</label>
+              <div class="field">
+                <select id="run-mode">
+                  <option value="testpage">Local Tracker Test Page (Safe offline demo)</option>
+                </select>
+              </div>
+              <p class="muted" id="sites-note">Local test page simulates a third-party SHA-256 email leak on blur.</p>
+              <div class="btn-row" style="margin-top: 8px;">
+                <button type="button" class="btn btn-sm" id="run-headed" role="switch" aria-checked="false">Chrome window: headless</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-launch" disabled>Launch browsing check</button>
+            <button type="button" class="btn" id="btn-replay">Replay recorded run</button>
+            <a class="btn" href="/testpage/index.html" target="_blank" rel="noopener">Open simulated target page</a>
+          </div>
+          <p class="muted" id="launch-hint">Arm the request sniffer above to enable launching a check.</p>
+        </section>
+
+        <section class="card" aria-labelledby="progress-heading">
+          <div class="row-head">
+            <div>
+              <h2 id="progress-heading">Automated browsing progress</h2>
+              <p class="muted" id="run-status-text">Idle &mdash; click Replay or turn on the sniffer and launch a check.</p>
+            </div>
+            <span class="pill tabular" id="run-counter">0 / 0 sites</span>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <ul class="flat-list" id="site-progress-list">
+            <li class="flat-row muted">No browsing run started yet.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="findings-heading">
+          <div class="row-head">
+            <div>
+              <h2 id="findings-heading">Evidence of data leakage</h2>
+              <p class="muted">Each finding shows what was observed in traffic, matched to a company where sourced, and marked unverified for storage.</p>
+            </div>
+            <span class="pill tabular" id="findings-count">0 findings</span>
+          </div>
+
+          <ul class="flat-list" id="findings-list">
+            <li class="flat-row muted">Run a check or replay a recorded run to see evidence chains here.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="tp-heading">
+          <div class="row-head">
+            <div>
+              <h2 id="tp-heading">Third-party domains contacted</h2>
+              <p class="muted">Every external domain contacted during browsing, even when no canary detail matched inside the request.</p>
+            </div>
+            <span class="pill tabular" id="tp-count">0 domains</span>
+          </div>
+          <div id="tp-table-wrap">
+            <p class="muted">No third-party requests recorded yet.</p>
+          </div>
+        </section>
+      </section>
+
+      <!-- 3. DIRECTORY -->
+      <section class="view" id="view-directory" data-view="directory" aria-labelledby="dir-title">
+        <p class="kicker">Sourced Canadian research</p>
+        <h1 id="dir-title">Canadian data brokers and opt-out routes</h1>
+        <p class="lede">
+          Companies and people-search directories researched by Tucker, with their domains, what they say they hold, and self-service or privacy-officer routes.
+        </p>
+
+        <section class="card">
+          <div class="field">
+            <label for="dir-search">Filter by company, domain, or data type</label>
+            <input id="dir-search" type="search" placeholder="Search e.g. canada411.ca, credit, Equifax, Reklaim..." />
+          </div>
+          <div class="filter-bar" role="group" aria-label="Route filter">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All companies</button>
+            <button type="button" class="filter-chip" data-filter="self-service" aria-pressed="false">Self-service</button>
+            <button type="button" class="filter-chip" data-filter="email" aria-pressed="false">Email / Privacy Officer</button>
+            <button type="button" class="filter-chip" data-filter="other" aria-pressed="false">Form / Unconfirmed</button>
+          </div>
+
+          <ul class="flat-list" id="directory-list">
+            <li class="flat-row muted">Loading sourced directory...</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="services-heading">
+          <h2 id="services-heading">Access, opt-out, and escalation tools</h2>
+          <p class="muted">Free Canadian privacy rights resources alongside the broker directory.</p>
+          <ul class="flat-list" id="services-list"></ul>
+        </section>
+      </section>
+
+      <!-- 4. CHECKUP & LETTER -->
+      <section class="view" id="view-letter" data-view="letter" aria-labelledby="letter-title">
+        <p class="kicker">Local-only action</p>
+        <h1 id="letter-title">Privacy checkup &amp; 30-day PIPEDA letter</h1>
+        <p class="lede">
+          Draft a Canadian PIPEDA access and consent-withdrawal request. Everything stays in your browser &mdash; zero network calls.
+        </p>
+
+        <div class="banner" role="note">
+          <strong>Local only — use made-up details in demos.</strong>
+          Based on the Office of the Privacy Commissioner of Canada (OPC) sample wording. Not legal advice.
+        </div>
+
+        <section class="card">
+          <div class="control-grid">
+            <div class="field">
+              <label for="letter-company">Company or broker</label>
+              <select id="letter-company"></select>
+            </div>
+            <div class="field">
+              <label for="letter-domain">Observed domain (optional)</label>
+              <input id="letter-domain" type="text" placeholder="e.g. tracker.example.net" />
+            </div>
+            <div class="field">
+              <label for="letter-sender">Your name (made-up for demo)</label>
+              <input id="letter-sender" type="text" value="Sam Rivera" />
+            </div>
+            <div class="field">
+              <label for="letter-email">Contact email (made-up for demo)</label>
+              <input id="letter-email" type="email" value="sam.rivera@example.com" />
+            </div>
+          </div>
+
+          <p class="muted tabular" id="letter-dates"></p>
+
+          <div class="field">
+            <label for="letter-body">Prefilled PIPEDA access-request letter</label>
+            <textarea id="letter-body" readonly></textarea>
+          </div>
+
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-copy-letter">Copy letter</button>
+            <a class="btn" href="https://www.priv.gc.ca/en/report-a-concern/" target="_blank" rel="noopener">OPC complaint guide</a>
+            <span class="muted" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </section>
+      </section>
+
+      <!-- 5. TUTORIALS -->
+      <section class="view" id="view-tutorials" data-view="tutorials" aria-labelledby="tut-title">
+        <p class="kicker">How to protect yourself online</p>
+        <h1 id="tut-title">Practical steps to stop data leakage</h1>
+        <p class="lede">
+          Concrete browser, email, and phone habits grounded in OPC, Mozilla, EFF, and FTC guidance &mdash; paired with what each defense still cannot stop.
+        </p>
+
+        <section class="card" aria-labelledby="checklist-heading">
+          <div class="row-head">
+            <div>
+              <h2 id="checklist-heading">Your 7-step privacy checklist</h2>
+              <p class="muted">Track what you have turned on in your own browser and phone. Saved locally in this page only.</p>
+            </div>
+            <span class="pill tabular" id="tut-checklist-count">0 / 7 done</span>
+          </div>
+          <div class="checklist-grid" id="tut-checklist"></div>
+        </section>
+
+        <section class="card" aria-labelledby="guides-heading">
+          <div class="row-head">
+            <div>
+              <h2 id="guides-heading">Guides by leak type</h2>
+              <p class="muted">Filter by what you want to block or check.</p>
+            </div>
+            <span class="pill tabular" id="tut-guide-count">7 guides</span>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Tutorial topic filter" style="margin-top: 12px;">
+            <button type="button" class="filter-chip" data-tut-filter="all" aria-pressed="true">All guides</button>
+            <button type="button" class="filter-chip" data-tut-filter="emails" aria-pressed="false">Hashed emails &amp; forms</button>
+            <button type="button" class="filter-chip" data-tut-filter="trackers" aria-pressed="false">Trackers &amp; cookies</button>
+            <button type="button" class="filter-chip" data-tut-filter="device" aria-pressed="false">Phone &amp; fingerprinting</button>
+            <button type="button" class="filter-chip" data-tut-filter="cleanup" aria-pressed="false">Check &amp; remove</button>
+          </div>
+          <ul class="flat-list" id="tut-guides-list">
+            <li class="flat-row muted">Loading privacy guides...</li>
+          </ul>
+        </section>
+
+        <div class="banner" role="note">
+          <strong>Honest limit: blockers cannot protect what you voluntarily submit.</strong>
+          Exact settings menus vary slightly by browser and OS version; verify on your device. Not legal advice.
+        </div>
+      </section>
+    </main>
+
+    <p class="footnote">Trail &middot; Local hackathon prototype &middot; Made-up personas only &middot; Not legal advice.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

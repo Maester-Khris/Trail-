@@ -1,0 +1,3511 @@
+{
+  "persona": {
+    "run_id": "c009",
+    "name": "Sam Rivera",
+    "username": "samrivera_c009",
+    "email": "sam.rivera.c009@example.com",
+    "phone": "416-555-0131",
+    "postal": "M5V 0A1",
+    "dob": "1991-04-17",
+    "street": "131 Example St",
+    "city": "Toronto",
+    "province": "ON"
+  },
+  "run": {
+    "date": "2026-12-12T14:20:40-05:00",
+    "consent": "none",
+    "sites": [
+      "https://www.indigo.ca/",
+      "https://www.tentree.ca/",
+      "https://ca.kotn.com/",
+      "https://www.knix.ca/",
+      "https://www.roots.com/ca/en/homepage"
+    ]
+  },
+  "sites": [
+    {
+      "name": "Indigo Books",
+      "site": "www.indigo.ca",
+      "url": "https://www.indigo.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": true,
+      "total_requests": 686,
+      "third_party_domain_count": 63,
+      "third_party_domains": [
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.shopify.com",
+          "requests": 55
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "swymstore-v3enterprise-01.swymrelay.com",
+          "requests": 23
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.google.com",
+          "requests": 17
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.tiktok.com",
+          "requests": 13
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.cookielaw.org",
+          "requests": 11
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ct.pinterest.com",
+          "requests": 9
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "otlp-http-production.shopifysvc.com",
+          "requests": 9
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.zeropartyforms.com",
+          "requests": 8
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "tr.snapchat.com",
+          "requests": 6
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.google.ca",
+          "requests": 6
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ac.cnstrc.com",
+          "requests": 5
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 5
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.segment.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn0.forter.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "px.ads.linkedin.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "24b3a5bab29f4d2a9ea1856fdf7ac1d6-e34a806cbdfc.cdn.forter.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn-widgetsrepository.yotpo.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "k.clarity.ms",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "match.adsrvr.org",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "shopify-gtm-suite.getelevar.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.google.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "c.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn2.forter.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "connect.facebook.net",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "insight.adsrvr.org",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "js.adsrvr.org",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.tapad.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixels.spotify.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "prod-consumer-app.integrations-itbl.co",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "s.pinimg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "sc-static.net",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.mczbf.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "a6.pinterest.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ad.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "alb.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.twitter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "api.ipstack.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "c.bing.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn3.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn6.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cjshpfy.cjintegrations.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cnstrc.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "e34a806cbdfc.cdn4.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "geolocation.onetrust.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ib.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel-config.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.byspotify.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.rubiconproject.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "prod-configuration-app.integrations-itbl.co",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "shop.app",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "snap.licdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "static.ads-twitter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "swymv3enterprise-01.azureedge.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "t.co",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "tr6.snapchat.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.linkedin.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.redditstatic.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 1
+    },
+    {
+      "name": "Tentree Canada",
+      "site": "www.tentree.ca",
+      "url": "https://www.tentree.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": true,
+      "total_requests": 495,
+      "third_party_domain_count": 59,
+      "third_party_domains": [
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.shopify.com",
+          "requests": 44
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "static.klaviyo.com",
+          "requests": 19
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.google.com",
+          "requests": 15
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "tentree-svg-icons.s3.us-west-2.amazonaws.com",
+          "requests": 12
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 10
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "otlp-http-production.shopifysvc.com",
+          "requests": 9
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "bat.bing.com",
+          "requests": 8
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "analytics.tiktok.com",
+          "requests": 6
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.gladly.com",
+          "requests": 6
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "tr.snapchat.com",
+          "requests": 6
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.google.ca",
+          "requests": 6
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 5
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "static-tracking.klaviyo.com",
+          "requests": 5
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "api-us.mida.so",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "b.applovin.com",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.attn.tv",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.mida.so",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "connect.facebook.net",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "tentreeca-ca.attn.tv",
+          "requests": 4
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "ad.doubleclick.net",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.jsdelivr.net",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.rebuyengine.com",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "fonts.googleapis.com",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "js.klarna.com",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "shop.app",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "static.rechargecdn.com",
+          "requests": 3
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "analytics.google.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cached.rebuyengine.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn-swell-assets.yotpo.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "creatives.attn.tv",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "pixel.tapad.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "pma.tentree.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "sc-static.net",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.googleadservices.com",
+          "requests": 2
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "a.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "api.config-security.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "api.powl.io",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn-loyalty.yotpo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn-static.okendo.io",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdn.powl.io",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cdnjs.cloudflare.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "d23dclunsivw3h.cloudfront.net",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "evergreen.tentree.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "fast.a.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "intg.snapchat.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "maxcdn.bootstrapcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "ncry1jb3pf.execute-api.us-west-2.amazonaws.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "openfpcdn.io",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "social-login.oxiapps.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "static-forms.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "static.hotjar.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "storage.googleapis.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "tr6.snapchat.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "trkapi.impact.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "widgets.automizely.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.datadoghq-browser-agent.com",
+          "requests": 1
+        },
+        {
+          "site": "www.tentree.ca",
+          "domain": "www.merchant-center-analytics.goog",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 1
+    },
+    {
+      "name": "Kotn Toronto",
+      "site": "ca.kotn.com",
+      "url": "https://ca.kotn.com/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": true,
+      "total_requests": 475,
+      "third_party_domain_count": 47,
+      "third_party_domains": [
+        {
+          "site": "ca.kotn.com",
+          "domain": "static.klaviyo.com",
+          "requests": 27
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "cdn.shopify.com",
+          "requests": 24
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "otlp-http-production.shopifysvc.com",
+          "requests": 13
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "www.google.com",
+          "requests": 6
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "a.clarity.ms",
+          "requests": 5
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "chat.digitalgenius.com",
+          "requests": 5
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "static-tracking.klaviyo.com",
+          "requests": 5
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "a.klaviyo.com",
+          "requests": 4
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "analytics.tiktok.com",
+          "requests": 4
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "t.contentsquare.net",
+          "requests": 4
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "www.googletagmanager.com",
+          "requests": 4
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "cmp.osano.com",
+          "requests": 3
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "ct.pinterest.com",
+          "requests": 3
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "shop.app",
+          "requests": 3
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "www.google.ca",
+          "requests": 3
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "analytics.google.com",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "c.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "connect.facebook.net",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "flow-cdn.us.dgdeepai.com",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "fonts.googleapis.com",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "www.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "www.googleadservices.com",
+          "requests": 2
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "acsbapp.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "ad.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "api-js.datadome.co",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "api.lab.amplitude.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "api2.amplitude.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "app.nectarsocial.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "c.ba.contentsquare.net",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "c.bing.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "cdn.acsbapp.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "cdn.klaviyomail.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "consent.api.osano.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "dr4qe3ddw9y32.cloudfront.net",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "extensions.shopifycdn.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "fast.a.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "po.kaktusapp.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "scripts.juniphq.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "service.goaudience.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "shopify-widget.route.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "shopify.route.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "sr-client-cfg.amplitude.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "static-forms.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "ca.kotn.com",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Knix Canada",
+      "site": "www.knix.ca",
+      "url": "https://www.knix.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 585,
+      "third_party_domain_count": 53,
+      "third_party_domains": [
+        {
+          "site": "www.knix.ca",
+          "domain": "static.klaviyo.com",
+          "requests": 42
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn.shopify.com",
+          "requests": 27
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "static.ada.support",
+          "requests": 14
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn.segment.com",
+          "requests": 13
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "otlp-http-production.shopifysvc.com",
+          "requests": 13
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "api.segment.io",
+          "requests": 12
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "creatives.attn.tv",
+          "requests": 7
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "api-sr.amplitude.com",
+          "requests": 6
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "api.ipify.org",
+          "requests": 6
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "api64.ipify.org",
+          "requests": 6
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn.rebuyengine.com",
+          "requests": 5
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "j.northbeam.io",
+          "requests": 4
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "knixca-ca.attn.tv",
+          "requests": 4
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "static-tracking.klaviyo.com",
+          "requests": 4
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "b.applovin.com",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn-widgetsrepository.yotpo.com",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn.attn.tv",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "fast.a.klaviyo.com",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "fonts.googleapis.com",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "rollout.ada.support",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "shop.app",
+          "requests": 3
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "e.postpilot.com",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "js.go2sdk.com",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "monorail-edge.shopifysvc.com",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "static.fbot.me",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 2
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "a.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cached.rebuyengine.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "campaign.fbot.me",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "cdn-static.okendo.io",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "d3ptznaucccg76.cloudfront.net",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "fonts.gstatic.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "geo.rebuyengine.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "kite.spicegems.org",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "knix-gr.ada.support",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "knixwearca.sjv.io",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "live.visually-io.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "o38990.ingest.us.sentry.io",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "p.typekit.net",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "public.fbot.me",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "rebuyengine.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "saasler-impact.herokuapp.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "sr-client-cfg.amplitude.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "static-forms.klaviyo.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "static.shopmy.us",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "trkapi.impact.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "us3-api.eng.bloomreach.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "use.typekit.net",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "utt.impactcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "www.datadoghq-browser-agent.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "www.google-analytics.com",
+          "requests": 1
+        },
+        {
+          "site": "www.knix.ca",
+          "domain": "xp2023-pix.s3.amazonaws.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Roots Canada",
+      "site": "www.roots.com",
+      "url": "https://www.roots.com/ca/en/homepage",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 359,
+      "third_party_domain_count": 56,
+      "third_party_domains": [
+        {
+          "site": "www.roots.com",
+          "domain": "static.ada.support",
+          "requests": 15
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics.tiktok.com",
+          "requests": 13
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "g.clarity.ms",
+          "requests": 8
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ad.doubleclick.net",
+          "requests": 7
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.googletagmanager.com",
+          "requests": 7
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "match.adsrvr.org",
+          "requests": 6
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google.com",
+          "requests": 6
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "13294162.fls.doubleclick.net",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "adservice.google.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ct.pinterest.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ib.adnxs.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "insight.adsrvr.org",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "js.adsrvr.org",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p11.techlab-cdn.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics.google.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "bat.bing.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "rollout.maple.ada.support",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google-analytics.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "17918281.fls.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "c.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.jsdelivr.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.noibu.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "connect.facebook.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "dc-17378535.fls.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.cquotient.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "pixel.rubiconproject.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "s.pinimg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "t.teads.tv",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "unpkg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google.ca",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.googleadservices.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "a6.pinterest.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "acdn.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "alb.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "api.us1.exponea.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "c.bing.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.brcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.cquotient.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cm.teads.tv",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "fonts.googleapis.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "maxcdn.bootstrapcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "o38990.ingest.us.sentry.io",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.brsrvr.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.teads.tv",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "pixel-config.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "roots11122.pcapredict.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "secure.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "static.cloudflareinsights.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "tag.rmp.rakuten.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.redditstatic.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    }
+  ],
+  "findings": [
+    {
+      "chain": {
+        "site": {
+          "value": "www.indigo.ca",
+          "status": "observed"
+        },
+        "domain": {
+          "value": "ct.pinterest.com",
+          "status": "observed"
+        },
+        "company": {
+          "value": "Third party, not a listed broker",
+          "type": "unlisted third party",
+          "listed_broker": false,
+          "status": "unverified",
+          "source": "Not in sourced Canadian broker directory"
+        },
+        "ask": {
+          "route": "none-found",
+          "value": "Look up domain WHOIS / site privacy notice before sending a PIPEDA request",
+          "url": null,
+          "status": "unverified",
+          "source": "Directory lookup",
+          "checked": "2026-12-12"
+        },
+        "stored": {
+          "status": "unverified",
+          "note": "sent is proven; stored or sold cannot be known from outside"
+        }
+      },
+      "sent": {
+        "field": "email",
+        "as": "sha256",
+        "location": "url"
+      },
+      "evidence": "GET .../user/?pd=%7B%22aem%22%3A%22551bf1073126c41805ab498aedd7e7758e457504521b158184f5387193e5cd87%22%7D&cb=1797103154909&dep=... (trimmed)"
+    },
+    {
+      "chain": {
+        "site": {
+          "value": "www.tentree.ca",
+          "status": "observed"
+        },
+        "domain": {
+          "value": "vunem.tentree.ca",
+          "status": "observed"
+        },
+        "company": {
+          "value": "Third party, not a listed broker",
+          "type": "unlisted third party",
+          "listed_broker": false,
+          "status": "unverified",
+          "source": "Not in sourced Canadian broker directory"
+        },
+        "ask": {
+          "route": "none-found",
+          "value": "Look up domain WHOIS / site privacy notice before sending a PIPEDA request",
+          "url": null,
+          "status": "unverified",
+          "source": "Directory lookup",
+          "checked": "2026-12-12"
+        },
+        "stored": {
+          "status": "unverified",
+          "note": "sent is proven; stored or sold cannot be known from outside"
+        }
+      },
+      "sent": {
+        "field": "email",
+        "as": "base64",
+        "location": "body"
+      },
+      "evidence": "POST https://vunem.tentree.ca/sst-ev [body: ...B%22encryptedEmail%22%3A%22c2FtLnJpdmVyYS5jMDA5QGV4YW1wbGUuY29t%22%2C%22otherIdentifiers%2...] (trimmed)"
+    }
+  ],
+  "third_parties": [
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.shopify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 55
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "swymstore-v3enterprise-01.swymrelay.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 23
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 17
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.cookielaw.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 11
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ct.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 9
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "otlp-http-production.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 9
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.zeropartyforms.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "tr.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ac.cnstrc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.segment.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn0.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "px.ads.linkedin.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "24b3a5bab29f4d2a9ea1856fdf7ac1d6-e34a806cbdfc.cdn.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn-widgetsrepository.yotpo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "k.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "match.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "shopify-gtm-suite.getelevar.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "c.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn2.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "insight.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "js.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.tapad.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixels.spotify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "prod-consumer-app.integrations-itbl.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "s.pinimg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "sc-static.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.mczbf.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "a6.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "alb.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.twitter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "api.ipstack.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "c.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn3.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn6.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cjshpfy.cjintegrations.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cnstrc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "e34a806cbdfc.cdn4.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "geolocation.onetrust.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ib.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel-config.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.byspotify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.rubiconproject.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "prod-configuration-app.integrations-itbl.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "shop.app",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "snap.licdn.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "static.ads-twitter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "swymv3enterprise-01.azureedge.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "t.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "tr6.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.linkedin.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.redditstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.shopify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 44
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "static.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 19
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 15
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "tentree-svg-icons.s3.us-west-2.amazonaws.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 12
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 10
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "otlp-http-production.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 9
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "bat.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.gladly.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "tr.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "static-tracking.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "api-us.mida.so",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "b.applovin.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.mida.so",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "tentreeca-ca.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.jsdelivr.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "js.klarna.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "shop.app",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "static.rechargecdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cached.rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn-swell-assets.yotpo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "creatives.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "pixel.tapad.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "pma.tentree.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "sc-static.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.googleadservices.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "api.config-security.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "api.powl.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn-loyalty.yotpo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn-static.okendo.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdn.powl.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cdnjs.cloudflare.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "d23dclunsivw3h.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "evergreen.tentree.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "fast.a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "intg.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "maxcdn.bootstrapcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "ncry1jb3pf.execute-api.us-west-2.amazonaws.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "openfpcdn.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "social-login.oxiapps.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "static-forms.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "static.hotjar.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "storage.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "tr6.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "trkapi.impact.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "widgets.automizely.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.datadoghq-browser-agent.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.tentree.ca",
+      "domain": "www.merchant-center-analytics.goog",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "static.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 27
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "cdn.shopify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 24
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "otlp-http-production.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "a.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "chat.digitalgenius.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "static-tracking.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "t.contentsquare.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "cmp.osano.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "ct.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "shop.app",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "c.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "flow-cdn.us.dgdeepai.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "www.googleadservices.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "acsbapp.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "api-js.datadome.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "api.lab.amplitude.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "api2.amplitude.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "app.nectarsocial.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "c.ba.contentsquare.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "c.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "cdn.acsbapp.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "cdn.klaviyomail.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "consent.api.osano.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "dr4qe3ddw9y32.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "extensions.shopifycdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "fast.a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "po.kaktusapp.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "scripts.juniphq.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "service.goaudience.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "shopify-widget.route.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "shopify.route.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "sr-client-cfg.amplitude.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "static-forms.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "ca.kotn.com",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 42
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn.shopify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 27
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 14
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn.segment.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "otlp-http-production.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "api.segment.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 12
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "creatives.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 7
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "api-sr.amplitude.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "api.ipify.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "api64.ipify.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn.rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "j.northbeam.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "knixca-ca.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static-tracking.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "b.applovin.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn-widgetsrepository.yotpo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn.attn.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "fast.a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "rollout.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "shop.app",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "e.postpilot.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "js.go2sdk.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "monorail-edge.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static.fbot.me",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "a.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cached.rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "campaign.fbot.me",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "cdn-static.okendo.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "d3ptznaucccg76.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "fonts.gstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "geo.rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "kite.spicegems.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "knix-gr.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "knixwearca.sjv.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "live.visually-io.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "o38990.ingest.us.sentry.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "p.typekit.net",
+      "company": "Adobe (Fonts / Typekit / Audience)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "public.fbot.me",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "rebuyengine.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "saasler-impact.herokuapp.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "sr-client-cfg.amplitude.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static-forms.klaviyo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "static.shopmy.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "trkapi.impact.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "us3-api.eng.bloomreach.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "use.typekit.net",
+      "company": "Adobe (Fonts / Typekit / Audience)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "utt.impactcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "www.datadoghq-browser-agent.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "www.google-analytics.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.knix.ca",
+      "domain": "xp2023-pix.s3.amazonaws.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "static.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 15
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "g.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 7
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 7
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "match.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "13294162.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "adservice.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ct.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ib.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "insight.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "js.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p11.techlab-cdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "bat.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "rollout.maple.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google-analytics.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "17918281.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "c.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.jsdelivr.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.noibu.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "dc-17378535.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.cquotient.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "pixel.rubiconproject.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "s.pinimg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "t.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "unpkg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.googleadservices.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "a6.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "acdn.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "alb.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "api.us1.exponea.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "c.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.brcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.cquotient.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cm.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "maxcdn.bootstrapcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "o38990.ingest.us.sentry.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.brsrvr.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "pixel-config.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "roots11122.pcapredict.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "secure.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "static.cloudflareinsights.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "tag.rmp.rakuten.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.redditstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "generated_from": "room/research/canadian-data-brokers-list.md and opt-out-services.md (2026-12-12)",
+  "note": "Sourced directory of Canadian brokers/directories plus common adtech domains for matching. Never an API.",
+  "brokers": [
+    {
+      "company": "Equifax Canada",
+      "type": "Credit bureau and marketing data",
+      "based_in": "Toronto, ON",
+      "holds": "Credit file; marketing and prescreened-offer lists",
+      "domains": ["equifax.ca", "equifax.com"],
+      "ask": {
+        "route": "email",
+        "value": "Written access or consent-withdrawal request to Equifax Canada privacy officer; cookie opt-outs via DAA/NAI",
+        "url": "https://www.equifax.ca/privacy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://www.equifax.ca/privacy",
+      "source": "equifax.ca/privacy, seen 12 Dec 2026",
+      "status": "Privacy page confirmed; Canadian online opt-out form not confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "TransUnion Canada",
+      "type": "Credit bureau",
+      "based_in": "Burlington, ON",
+      "holds": "Credit file; marketing lists",
+      "domains": ["transunion.ca", "transunion.com"],
+      "ask": {
+        "route": "email",
+        "value": "Withdraw consent or ask for your file via the privacy officer; DAA Canada / NAI / AdChoices for ad tracking",
+        "url": "https://members.transunion.ca/tucan_en/privacyPolicy.page",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://members.transunion.ca/tucan_en/privacyPolicy.page",
+      "source": "TransUnion Canada privacy page, seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Data Axle Canada (InfoCanada)",
+      "type": "Compiled marketing lists and data",
+      "based_in": "Ontario (InfoCanada brand)",
+      "holds": "Consumer and business mailing lists, emails, phone, demographics",
+      "domains": ["infocanada.ca", "data-axle.com"],
+      "ask": {
+        "route": "form",
+        "value": "Data Axle do-not-sell-my-data form; additional choices section lists email and phone routes",
+        "url": "https://www.infocanada.ca/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://www.infocanada.ca/privacy-policy",
+      "source": "infocanada.ca privacy policy seen 12 Dec 2026",
+      "status": "Form confirmed; Canadian response time not stated",
+      "listed_broker": true
+    },
+    {
+      "company": "Cornerstone Group of Companies",
+      "type": "List brokerage and database marketing",
+      "based_in": "Toronto, ON",
+      "holds": "Consumer, donor and prospect mailing lists; compiled Canadian lists",
+      "domains": ["cstonecanada.com", "cstonecompanies.com"],
+      "ask": {
+        "route": "none-found",
+        "value": "Ask privacy officer in writing for your file and to stop list use (website unconfirmed)",
+        "url": null,
+        "checked": "2026-12-12"
+      },
+      "privacy_page": null,
+      "source": "OPC 2014 report names Cornerstone; LinkedIn says acquired by Deloitte Canada",
+      "status": "Unconfirmed — check before using",
+      "listed_broker": true
+    },
+    {
+      "company": "Environics Analytics",
+      "type": "Analytics and segmentation (PRIZM, DemoStats)",
+      "based_in": "Toronto, ON",
+      "holds": "Neighbourhood and consumer segments built from surveys and administrative data",
+      "domains": ["environicsanalytics.com"],
+      "ask": {
+        "route": "email",
+        "value": "Contact the privacy officer; policy says it acts as a processor for client data",
+        "url": "https://environicsanalytics.com/footer/privacy/services-privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://environicsanalytics.com/footer/privacy/services-privacy-policy",
+      "source": "services privacy policy seen 12 Dec 2026",
+      "status": "Page confirmed; consumer opt-out route not stated",
+      "listed_broker": true
+    },
+    {
+      "company": "Manifold Data Mining",
+      "type": "Data analytics and modelling",
+      "based_in": "Toronto, ON",
+      "holds": "Area-level models and segments; policy says it does not collect identifying data",
+      "domains": ["manifolddatamining.com"],
+      "ask": {
+        "route": "email",
+        "value": "Email privacy contact with questions (policy states no personal file to opt out of)",
+        "url": "https://manifolddatamining.com/privacy-policy/",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://manifolddatamining.com/privacy-policy/",
+      "source": "privacy policy seen 12 Dec 2026",
+      "status": "Self-declared; not independently checked",
+      "listed_broker": true
+    },
+    {
+      "company": "Vividata",
+      "type": "Consumer and media measurement",
+      "based_in": "Toronto, ON",
+      "holds": "Survey answers and passive measurement of reading and viewing, plus demographics",
+      "domains": ["vividata.ca"],
+      "ask": {
+        "route": "email",
+        "value": "Email or phone privacy contact on site; newer product allows withdrawing measurement consent in cookie settings",
+        "url": "https://vividata.ca/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://vividata.ca/privacy-policy",
+      "source": "privacy pages seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Numeris",
+      "type": "TV and radio audience measurement",
+      "based_in": "Toronto, ON",
+      "holds": "Panel household viewing and listening data, device and platform data",
+      "domains": ["numeris.ca"],
+      "ask": {
+        "route": "email",
+        "value": "Ask to leave panel and remove data via privacy contact in policy",
+        "url": "https://www.numeris.ca/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://www.numeris.ca/privacy-policy",
+      "source": "privacy policy seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Ipsos Canada",
+      "type": "Market research and survey panels",
+      "based_in": "Toronto, ON",
+      "holds": "Panel profiles, survey answers, some passive data",
+      "domains": ["ipsos.com"],
+      "ask": {
+        "route": "email",
+        "value": "dpo.canada@ipsos.com",
+        "url": "mailto:dpo.canada@ipsos.com",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://www.ipsos.com/en-ca/about-us/privacy-data-protection",
+      "source": "privacy and data protection page seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Leger (Leger Marketing)",
+      "type": "Polling and panel research",
+      "based_in": "Montreal, QC",
+      "holds": "LEO panel profiles and survey answers",
+      "domains": ["leger360.com"],
+      "ask": {
+        "route": "email",
+        "value": "Leave the panel or ask privacy contact for your file",
+        "url": "https://leger360.com/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://leger360.com/privacy-policy",
+      "source": "privacy policy seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Reklaim Ltd",
+      "type": "Data broker and opt-out data seller",
+      "based_in": "Toronto & Etobicoke, ON",
+      "holds": "Consumer profiles; sells do-not-sell opt-out signals to advertisers",
+      "domains": ["reklaimyou.com", "reklaimyours.com"],
+      "ask": {
+        "route": "email",
+        "value": "privacy@reklaimyou.com (or do-not-sell web form)",
+        "url": "mailto:privacy@reklaimyou.com",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://reklaimyou.com/data-broker-privacy-notice",
+      "source": "official pages seen 12 Dec 2026",
+      "status": "Confirmed; US registry also lists reklaimyours.com",
+      "listed_broker": true
+    },
+    {
+      "company": "Yellow Pages Canada (YP)",
+      "type": "Directory publisher",
+      "based_in": "Toronto, ON",
+      "holds": "Business and people directory listings",
+      "domains": ["yp.ca"],
+      "ask": {
+        "route": "email",
+        "value": "privacy@yp.ca",
+        "url": "mailto:privacy@yp.ca",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://corporate.yp.ca/privacy-statement",
+      "source": "privacy statement seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "Canada411 (Yellow Pages)",
+      "type": "People-search directory",
+      "based_in": "Canada (Yellow Pages)",
+      "holds": "Name, address and listed phone number",
+      "domains": ["canada411.ca"],
+      "ask": {
+        "route": "self-service",
+        "value": "Listing removal form via FAQ (two working days, web only)",
+        "url": "https://www.canada411.ca/help.html?key=faq",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://corporate.yp.ca/privacy-statement",
+      "source": "official help page seen 12 Dec 2026",
+      "status": "Confirmed",
+      "listed_broker": true
+    },
+    {
+      "company": "411.ca (411 Local Search Corp)",
+      "type": "Local search and person directory",
+      "based_in": "Toronto, ON",
+      "holds": "Name, address and phone listings",
+      "domains": ["411.ca"],
+      "ask": {
+        "route": "email",
+        "value": "privacy@411.ca (send listing URL; email address to verify)",
+        "url": "mailto:privacy@411.ca",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://411.ca/privacy-policy",
+      "source": "privacy policy seen 12 Dec 2026; email from contact listing",
+      "status": "Policy confirmed; email address to check",
+      "listed_broker": true
+    },
+    {
+      "company": "WhitePages Canada",
+      "type": "People-search directory",
+      "based_in": "Canada",
+      "holds": "Name, address and phone number",
+      "domains": ["whitepagescanada.ca"],
+      "ask": {
+        "route": "self-service",
+        "value": "Online removal form (up to two weeks)",
+        "url": "https://www.whitepagescanada.ca/remove-info.php",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": null,
+      "source": "removal page fetched 12 Dec 2026",
+      "status": "Form confirmed; no privacy policy found",
+      "listed_broker": true
+    },
+    {
+      "company": "411Numbers",
+      "type": "People-search directory",
+      "based_in": "Canada and US",
+      "holds": "Name, address and phone, including unlisted numbers",
+      "domains": ["411numbers.ca"],
+      "ask": {
+        "route": "form",
+        "value": "Free removal form (per OPC finding PIPEDA 2019-005; re-check site)",
+        "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2019/pipeda-2019-005",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": null,
+      "source": "OPC PIPEDA 2019-005",
+      "status": "OPC source; site not re-checked",
+      "listed_broker": true
+    },
+    {
+      "company": "LexisNexis Canada (Risk Solutions)",
+      "type": "Risk, background and public-record data",
+      "based_in": "Canada",
+      "holds": "Public records, skip-trace and background data",
+      "domains": ["lexisnexis.ca", "lexisnexis.com"],
+      "ask": {
+        "route": "none-found",
+        "value": "US online portal is US-only; send written PIPEDA request to Canadian privacy officer",
+        "url": "https://www.lexisnexis.ca",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": null,
+      "source": "US registry rows; OPC guidance",
+      "status": "Canadian online route unconfirmed — check",
+      "listed_broker": true
+    },
+    {
+      "company": "Acxiom",
+      "type": "Marketing data (US; limited Canadian work)",
+      "based_in": "Conway, AR, US",
+      "holds": "OPC 2014 noted Canadian work limited to directory products",
+      "domains": ["acxiom.com", "rlcdn.com", "liveramp.com"],
+      "ask": {
+        "route": "none-found",
+        "value": "No Canadian opt-out route found",
+        "url": "https://www.acxiom.com/privacy/",
+        "checked": "2026-12-12"
+      },
+      "privacy_page": "https://www.acxiom.com/privacy/",
+      "source": "OPC 2014 report; Acxiom privacy page",
+      "status": "Limited or legacy in Canada",
+      "listed_broker": true
+    }
+  ],
+  "adtech_references": [
+    {
+      "company": "Simulated Local Tracker (Demo)",
+      "type": "Local test endpoint",
+      "domains": ["fake-tracker.localhost"],
+      "ask": {
+        "route": "none-found",
+        "value": "Demo only — simulated local endpoint on this computer",
+        "url": null,
+        "checked": "2026-12-12"
+      },
+      "source": "checker/testpage/index.html",
+      "listed_broker": false
+    },
+    {
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "type": "Third-party ad and measurement network",
+      "domains": ["googletagmanager.com", "google-analytics.com", "doubleclick.net", "googlesyndication.com", "googleadservices.com", "google.com", "google.ca"],
+      "ask": {
+        "route": "self-service",
+        "value": "My Ad Center / Google privacy request",
+        "url": "https://policies.google.com/privacy",
+        "checked": "2026-12-12"
+      },
+      "source": "policies.google.com/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "Meta Platforms (Facebook Pixel)",
+      "type": "Third-party ad network",
+      "domains": ["connect.facebook.net", "facebook.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "Meta Privacy Center / Off-Facebook Activity",
+        "url": "https://www.facebook.com/privacy/policy/",
+        "checked": "2026-12-12"
+      },
+      "source": "facebook.com/privacy/policy",
+      "listed_broker": false
+    },
+    {
+      "company": "Microsoft Advertising / Bing",
+      "type": "Third-party ad network",
+      "domains": ["bat.bing.com", "bing.com", "clarity.ms"],
+      "ask": {
+        "route": "self-service",
+        "value": "Microsoft Privacy Dashboard",
+        "url": "https://privacy.microsoft.com/",
+        "checked": "2026-12-12"
+      },
+      "source": "privacy.microsoft.com",
+      "listed_broker": false
+    },
+    {
+      "company": "LinkedIn (Insight Tag)",
+      "type": "Third-party ad network",
+      "domains": ["ads.linkedin.com", "snap.licdn.com", "linkedin.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "LinkedIn Privacy Settings",
+        "url": "https://www.linkedin.com/legal/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "source": "linkedin.com/legal/privacy-policy",
+      "listed_broker": false
+    },
+    {
+      "company": "Oracle Infinity / BlueKai",
+      "type": "Third-party analytics and DMP",
+      "domains": ["oracleinfinity.io", "bluekai.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "Oracle Advertising Privacy Choices",
+        "url": "https://www.oracle.com/legal/privacy/advertising-privacy-policy.html",
+        "checked": "2026-12-12"
+      },
+      "source": "oracle.com/legal/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "Siteimprove Analytics",
+      "type": "Third-party web analytics",
+      "domains": ["siteimproveanalytics.com", "siteimproveanalytics.io"],
+      "ask": {
+        "route": "email",
+        "value": "Siteimprove Privacy Policy",
+        "url": "https://www.siteimprove.com/privacy/privacy-policy/",
+        "checked": "2026-12-12"
+      },
+      "source": "siteimprove.com/privacy/privacy-policy",
+      "listed_broker": false
+    },
+    {
+      "company": "Adobe (Fonts / Typekit / Audience)",
+      "type": "Third-party fonts and analytics",
+      "domains": ["typekit.net", "demdex.net", "omtrdc.net"],
+      "ask": {
+        "route": "self-service",
+        "value": "Adobe Privacy Center",
+        "url": "https://www.adobe.com/privacy.html",
+        "checked": "2026-12-12"
+      },
+      "source": "adobe.com/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "Pinterest (Conversion Tag)",
+      "type": "Third-party ad and conversion network",
+      "domains": ["pinterest.com", "pinimg.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "Pinterest Privacy Settings / Personalization",
+        "url": "https://policy.pinterest.com/en/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "source": "policy.pinterest.com/en/privacy-policy",
+      "listed_broker": false
+    },
+    {
+      "company": "TikTok (Pixel / Analytics)",
+      "type": "Third-party ad network",
+      "domains": ["tiktok.com", "tiktokw.us"],
+      "ask": {
+        "route": "self-service",
+        "value": "TikTok Privacy Policy",
+        "url": "https://www.tiktok.com/legal/page/row/privacy-policy/en",
+        "checked": "2026-12-12"
+      },
+      "source": "tiktok.com/legal/page/row/privacy-policy/en",
+      "listed_broker": false
+    },
+    {
+      "company": "Snap Inc. (Snap Pixel)",
+      "type": "Third-party ad network",
+      "domains": ["snapchat.com", "sc-static.net"],
+      "ask": {
+        "route": "self-service",
+        "value": "Snap Privacy Policy",
+        "url": "https://values.snap.com/privacy/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "source": "values.snap.com/privacy/privacy-policy",
+      "listed_broker": false
+    },
+    {
+      "company": "Reddit (Reddit Pixel)",
+      "type": "Third-party ad network",
+      "domains": ["reddit.com", "redditstatic.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "Reddit Privacy Policy",
+        "url": "https://www.reddit.com/policies/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "source": "reddit.com/policies/privacy-policy",
+      "listed_broker": false
+    },
+    {
+      "company": "Index Exchange (Casale Media, Toronto)",
+      "type": "Ad exchange (Toronto-based)",
+      "domains": ["casalemedia.com", "indexexchange.com"],
+      "ask": {
+        "route": "self-service",
+        "value": "Index Exchange Privacy Policy",
+        "url": "https://www.indexexchange.com/privacy/",
+        "checked": "2026-12-12"
+      },
+      "source": "indexexchange.com/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "The Trade Desk",
+      "type": "Adtech DSP",
+      "domains": ["adsrvr.org"],
+      "ask": {
+        "route": "self-service",
+        "value": "The Trade Desk Opt-Out & Privacy",
+        "url": "https://www.thetradedesk.com/en/privacy",
+        "checked": "2026-12-12"
+      },
+      "source": "thetradedesk.com/en/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "Klaviyo",
+      "type": "Marketing automation & email forms",
+      "domains": ["klaviyo.com", "klaviyomail.com"],
+      "ask": {
+        "route": "email",
+        "value": "Klaviyo Privacy Notice",
+        "url": "https://www.klaviyo.com/legal/privacy",
+        "checked": "2026-12-12"
+      },
+      "source": "klaviyo.com/legal/privacy",
+      "listed_broker": false
+    },
+    {
+      "company": "Tentree Server-Side Tagging (Elevar)",
+      "type": "First-party server-side tracking endpoint",
+      "domains": ["vunem.tentree.ca", "getelevar.com"],
+      "ask": {
+        "route": "email",
+        "value": "Tentree Privacy Policy",
+        "url": "https://www.tentree.com/pages/privacy-policy",
+        "checked": "2026-12-12"
+      },
+      "source": "tentree.com/pages/privacy-policy",
+      "listed_broker": false
+    }
+  ],
+  "opt_out_services": [
+    {
+      "service": "OPC access request guide",
+      "what": "How to ask any Canadian company what personal data it holds (30-day legal reply window)",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/your-privacy-rights/",
+      "cost": "Free"
+    },
+    {
+      "service": "OPC complaint",
+      "what": "Escalate if a company ignores or refuses your access/removal request",
+      "url": "https://www.priv.gc.ca/en/report-a-concern/",
+      "cost": "Free"
+    },
+    {
+      "service": "AdChoices Canada (DAAC)",
+      "what": "Opt out of interest-based ads from participating Canadian ad companies (cookie-based)",
+      "url": "https://youradchoices.ca/choices/",
+      "cost": "Free"
+    },
+    {
+      "service": "Google results about you",
+      "what": "Ask Google to remove pages with your personal details from Search results",
+      "url": "https://support.google.com/websearch/answer/12719076",
+      "cost": "Free"
+    },
+    {
+      "service": "Have I Been Pwned",
+      "what": "Checks if an email appeared in known past breaches (does not remove data; made-up email returns not found)",
+      "url": "https://haveibeenpwned.com",
+      "cost": "Free"
+    }
+  ]
+}

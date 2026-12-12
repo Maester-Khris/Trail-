@@ -1,0 +1,2228 @@
+{
+  "persona": {
+    "run_id": "d4e0",
+    "name": "Sam Rivera",
+    "username": "samrivera_d4e0",
+    "email": "sam.rivera.d4e0@example.com",
+    "phone": "416-555-0156",
+    "postal": "M5V 0A1",
+    "dob": "1991-04-17",
+    "street": "156 Example St",
+    "city": "Toronto",
+    "province": "ON"
+  },
+  "run": {
+    "date": "2026-12-12T14:17:36-05:00",
+    "consent": "none",
+    "sites": [
+      "https://www.indigo.ca/",
+      "https://www.roots.com/ca/en/homepage",
+      "https://www.simons.ca/en",
+      "https://well.ca/",
+      "https://www.mec.ca/en",
+      "https://www.toronto.ca/home/social-media/e-updates/"
+    ]
+  },
+  "sites": [
+    {
+      "name": "Indigo Books",
+      "site": "www.indigo.ca",
+      "url": "https://www.indigo.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": true,
+      "total_requests": 674,
+      "third_party_domain_count": 63,
+      "third_party_domains": [
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.shopify.com",
+          "requests": 54
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "swymstore-v3enterprise-01.swymrelay.com",
+          "requests": 20
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.google.com",
+          "requests": 17
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.tiktok.com",
+          "requests": 13
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.cookielaw.org",
+          "requests": 11
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ct.pinterest.com",
+          "requests": 8
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.zeropartyforms.com",
+          "requests": 8
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "tr.snapchat.com",
+          "requests": 6
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.google.ca",
+          "requests": 6
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ac.cnstrc.com",
+          "requests": 5
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 5
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "otlp-http-production.shopifysvc.com",
+          "requests": 5
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn.segment.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn0.forter.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "px.ads.linkedin.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 4
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "3be873d88c514a278fe82c13e93e1644-e34a806cbdfc.cdn.forter.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn-widgetsrepository.yotpo.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "match.adsrvr.org",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "shopify-gtm-suite.getelevar.com",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "t.clarity.ms",
+          "requests": 3
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.google.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "c.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn2.forter.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "connect.facebook.net",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "insight.adsrvr.org",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "js.adsrvr.org",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.tapad.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixels.spotify.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "prod-consumer-app.integrations-itbl.co",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "s.pinimg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "sc-static.net",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.mczbf.com",
+          "requests": 2
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "a6.pinterest.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ad.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "alb.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "analytics.twitter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "api.ipstack.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "c.bing.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn3.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cdn6.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cjshpfy.cjintegrations.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "cnstrc.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "e34a806cbdfc.cdn4.forter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "geolocation.onetrust.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "ib.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel-config.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.byspotify.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "pixel.rubiconproject.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "prod-configuration-app.integrations-itbl.co",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "shop.app",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "snap.licdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "static.ads-twitter.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "swymv3enterprise-01.azureedge.net",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "t.co",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "tr6.snapchat.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.linkedin.com",
+          "requests": 1
+        },
+        {
+          "site": "www.indigo.ca",
+          "domain": "www.redditstatic.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 1
+    },
+    {
+      "name": "Roots Canada",
+      "site": "www.roots.com",
+      "url": "https://www.roots.com/ca/en/homepage",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 353,
+      "third_party_domain_count": 56,
+      "third_party_domains": [
+        {
+          "site": "www.roots.com",
+          "domain": "static.ada.support",
+          "requests": 15
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics.tiktok.com",
+          "requests": 11
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ad.doubleclick.net",
+          "requests": 7
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.googletagmanager.com",
+          "requests": 7
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google.com",
+          "requests": 6
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "a.clarity.ms",
+          "requests": 5
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "match.adsrvr.org",
+          "requests": 5
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "13294162.fls.doubleclick.net",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "adservice.google.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ct.pinterest.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "ib.adnxs.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "insight.adsrvr.org",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "js.adsrvr.org",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p11.techlab-cdn.com",
+          "requests": 4
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics.google.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "bat.bing.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "rollout.maple.ada.support",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google-analytics.com",
+          "requests": 3
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "17918281.fls.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "c.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.jsdelivr.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.noibu.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cm.g.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "connect.facebook.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "dc-17378535.fls.doubleclick.net",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.cquotient.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "pixel.rubiconproject.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "s.pinimg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "t.teads.tv",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "unpkg.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.google.ca",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.googleadservices.com",
+          "requests": 2
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "a6.pinterest.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "acdn.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "alb.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "api.us1.exponea.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "c.bing.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.brcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cdn.cquotient.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "cm.teads.tv",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "fonts.googleapis.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "maxcdn.bootstrapcdn.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "o38990.ingest.us.sentry.io",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.brsrvr.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "p.teads.tv",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "pixel-config.reddit.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "roots11122.pcapredict.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "secure.adnxs.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "static.cloudflareinsights.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "tag.rmp.rakuten.com",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.roots.com",
+          "domain": "www.redditstatic.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Simons Canada",
+      "site": "www.simons.ca",
+      "url": "https://www.simons.ca/en",
+      "status": "blocked",
+      "http_status": 403,
+      "note": "HTTP 403",
+      "email_filled": false,
+      "total_requests": 13,
+      "third_party_domain_count": 2,
+      "third_party_domains": [
+        {
+          "site": "www.simons.ca",
+          "domain": "challenges.cloudflare.com",
+          "requests": 4
+        },
+        {
+          "site": "www.simons.ca",
+          "domain": "brunhild.challenges.cloudflare.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Well.ca",
+      "site": "well.ca",
+      "url": "https://well.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": true,
+      "total_requests": 197,
+      "third_party_domain_count": 44,
+      "third_party_domains": [
+        {
+          "site": "well.ca",
+          "domain": "dr9wvh6oz7mzp.cloudfront.net",
+          "requests": 59
+        },
+        {
+          "site": "well.ca",
+          "domain": "d2i6p126yvrgeu.cloudfront.net",
+          "requests": 18
+        },
+        {
+          "site": "well.ca",
+          "domain": "analytics.tiktok.com",
+          "requests": 13
+        },
+        {
+          "site": "well.ca",
+          "domain": "service.force.com",
+          "requests": 12
+        },
+        {
+          "site": "well.ca",
+          "domain": "30eff71be68b.aed9f848.us-east-1.token.awswaf.com",
+          "requests": 8
+        },
+        {
+          "site": "well.ca",
+          "domain": "use.typekit.net",
+          "requests": 6
+        },
+        {
+          "site": "well.ca",
+          "domain": "bat.bing.com",
+          "requests": 5
+        },
+        {
+          "site": "well.ca",
+          "domain": "apps.bazaarvoice.com",
+          "requests": 4
+        },
+        {
+          "site": "well.ca",
+          "domain": "js.klarna.com",
+          "requests": 3
+        },
+        {
+          "site": "well.ca",
+          "domain": "product-initjs.prod.rfksrv.com",
+          "requests": 3
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.google.com",
+          "requests": 3
+        },
+        {
+          "site": "well.ca",
+          "domain": "bzrcdn.openai.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "d.la1-c2-ia5.salesforceliveagent.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "d.la11-core1.sfdc-yok3vb.salesforceliveagent.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "prod-east-alweb-mt.rfksrv.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "secure-cdn.mplxtms.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.google.ca",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 2
+        },
+        {
+          "site": "well.ca",
+          "domain": "30eff71be68b.us-east-1.sdk.awswaf.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "6259509.collect.igodigital.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "68435223-prod.rfksrv.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "ad.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "analytics-ipv6.tiktokw.us",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "analytics.google.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "bzr.openai.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "cdn.jst.ai",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "connect.facebook.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "d2j3qa5nc37287.cloudfront.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "googleads.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "my.jst.ai",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "network-a.bazaarvoice.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "nova.collect.igodigital.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "p.typekit.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "prod-east-rcd-mt.rfksrv.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "rfk-staticfiles-prod.s3.amazonaws.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "rum-collector-2.pingdom.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "rum-static.pingdom.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "tag.rmp.rakuten.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.cookie-banner.ca",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.facebook.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.googleadservices.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.googleoptimize.com",
+          "requests": 1
+        },
+        {
+          "site": "well.ca",
+          "domain": "www.gstatic.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "MEC Canada",
+      "site": "www.mec.ca",
+      "url": "https://www.mec.ca/en",
+      "status": "blocked",
+      "http_status": 403,
+      "note": "HTTP 403",
+      "email_filled": false,
+      "total_requests": 7,
+      "third_party_domain_count": 0,
+      "third_party_domains": [],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "City of Toronto e-Updates",
+      "site": "www.toronto.ca",
+      "url": "https://www.toronto.ca/home/social-media/e-updates/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 92,
+      "third_party_domain_count": 8,
+      "third_party_domains": [
+        {
+          "site": "www.toronto.ca",
+          "domain": "www.gstatic.com",
+          "requests": 8
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "d.oracleinfinity.io",
+          "requests": 3
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "www.google.com",
+          "requests": 3
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "dc.oracleinfinity.io",
+          "requests": 2
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "c.oracleinfinity.io",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate-pa.googleapis.com",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate.google.com",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate.googleapis.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    }
+  ],
+  "findings": [
+    {
+      "chain": {
+        "site": {
+          "value": "www.indigo.ca",
+          "status": "observed"
+        },
+        "domain": {
+          "value": "ct.pinterest.com",
+          "status": "observed"
+        },
+        "company": {
+          "value": "Third party, not a listed broker",
+          "type": "unlisted third party",
+          "listed_broker": false,
+          "status": "unverified",
+          "source": "Not in sourced Canadian broker directory"
+        },
+        "ask": {
+          "route": "none-found",
+          "value": "Look up domain WHOIS / site privacy notice before sending a PIPEDA request",
+          "url": null,
+          "status": "unverified",
+          "source": "Directory lookup",
+          "checked": "2026-12-12"
+        },
+        "stored": {
+          "status": "unverified",
+          "note": "sent is proven; stored or sold cannot be known from outside"
+        }
+      },
+      "sent": {
+        "field": "email",
+        "as": "sha256",
+        "location": "url"
+      },
+      "evidence": "GET .../user/?pd=%7B%22aem%22%3A%2244001d9df15db35b839bdf4d7d2bc05bc8299cacbe196c1806d9b984a52a7baf%22%7D&cb=1797103009889&dep=... (trimmed)"
+    }
+  ],
+  "third_parties": [
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.shopify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 54
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "swymstore-v3enterprise-01.swymrelay.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 20
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 17
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.cookielaw.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 11
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ct.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.zeropartyforms.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "tr.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ac.cnstrc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "otlp-http-production.shopifysvc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn.segment.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn0.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "px.ads.linkedin.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "3be873d88c514a278fe82c13e93e1644-e34a806cbdfc.cdn.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn-widgetsrepository.yotpo.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "match.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "shopify-gtm-suite.getelevar.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "t.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "c.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn2.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "insight.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "js.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.tapad.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixels.spotify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "prod-consumer-app.integrations-itbl.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "s.pinimg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "sc-static.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.mczbf.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "a6.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "alb.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "analytics.twitter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "api.ipstack.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "c.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn3.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cdn6.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cjshpfy.cjintegrations.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "cnstrc.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "e34a806cbdfc.cdn4.forter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "geolocation.onetrust.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "ib.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel-config.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.byspotify.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "pixel.rubiconproject.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "prod-configuration-app.integrations-itbl.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "shop.app",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "snap.licdn.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "static.ads-twitter.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "swymv3enterprise-01.azureedge.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "t.co",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "tr6.snapchat.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.linkedin.com",
+      "company": "LinkedIn (Insight Tag)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.indigo.ca",
+      "domain": "www.redditstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "static.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 15
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 11
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 7
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 7
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "a.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "match.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "13294162.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "adservice.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ct.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "ib.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "insight.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "js.adsrvr.org",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p11.techlab-cdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "bat.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "rollout.maple.ada.support",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google-analytics.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "17918281.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "c.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.jsdelivr.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.noibu.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cm.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "dc-17378535.fls.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.cquotient.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "pixel.rubiconproject.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "s.pinimg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "t.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "unpkg.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.googleadservices.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "a6.pinterest.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "acdn.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "alb.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "api.us1.exponea.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "c.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.brcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cdn.cquotient.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "cm.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "maxcdn.bootstrapcdn.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "o38990.ingest.us.sentry.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.brsrvr.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "p.teads.tv",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "pixel-config.reddit.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "roots11122.pcapredict.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "secure.adnxs.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "static.cloudflareinsights.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "tag.rmp.rakuten.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.roots.com",
+      "domain": "www.redditstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.simons.ca",
+      "domain": "challenges.cloudflare.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.simons.ca",
+      "domain": "brunhild.challenges.cloudflare.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "dr9wvh6oz7mzp.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 59
+    },
+    {
+      "site": "well.ca",
+      "domain": "d2i6p126yvrgeu.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 18
+    },
+    {
+      "site": "well.ca",
+      "domain": "analytics.tiktok.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 13
+    },
+    {
+      "site": "well.ca",
+      "domain": "service.force.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 12
+    },
+    {
+      "site": "well.ca",
+      "domain": "30eff71be68b.aed9f848.us-east-1.token.awswaf.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "well.ca",
+      "domain": "use.typekit.net",
+      "company": "Adobe (Fonts / Typekit / Audience)",
+      "listed_broker": false,
+      "requests": 6
+    },
+    {
+      "site": "well.ca",
+      "domain": "bat.bing.com",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "well.ca",
+      "domain": "apps.bazaarvoice.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "well.ca",
+      "domain": "js.klarna.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "well.ca",
+      "domain": "product-initjs.prod.rfksrv.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "well.ca",
+      "domain": "bzrcdn.openai.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "d.la1-c2-ia5.salesforceliveagent.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "d.la11-core1.sfdc-yok3vb.salesforceliveagent.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "prod-east-alweb-mt.rfksrv.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "secure-cdn.mplxtms.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "well.ca",
+      "domain": "30eff71be68b.us-east-1.sdk.awswaf.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "6259509.collect.igodigital.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "68435223-prod.rfksrv.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "ad.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "analytics-ipv6.tiktokw.us",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "bzr.openai.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "cdn.jst.ai",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "connect.facebook.net",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "d2j3qa5nc37287.cloudfront.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "googleads.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "my.jst.ai",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "network-a.bazaarvoice.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "nova.collect.igodigital.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "p.typekit.net",
+      "company": "Adobe (Fonts / Typekit / Audience)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "prod-east-rcd-mt.rfksrv.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "rfk-staticfiles-prod.s3.amazonaws.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "rum-collector-2.pingdom.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "rum-static.pingdom.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "tag.rmp.rakuten.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.cookie-banner.ca",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.facebook.com",
+      "company": "Meta Platforms (Facebook Pixel)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.googleadservices.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.googleoptimize.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "well.ca",
+      "domain": "www.gstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "www.gstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "d.oracleinfinity.io",
+      "company": "Oracle Infinity / BlueKai",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "dc.oracleinfinity.io",
+      "company": "Oracle Infinity / BlueKai",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "c.oracleinfinity.io",
+      "company": "Oracle Infinity / BlueKai",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate-pa.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    }
+  ]
+}

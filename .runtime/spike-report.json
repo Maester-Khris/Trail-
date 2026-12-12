@@ -1,0 +1,536 @@
+{
+  "persona": {
+    "run_id": "spike1",
+    "name": "Sam Rivera",
+    "email": "sam.rivera.spike1@example.com",
+    "postal": "M5V 0A1"
+  },
+  "run": {
+    "date": "2026-12-12T14:03:59-05:00",
+    "consent": "none",
+    "sites": [
+      "https://www.toronto.ca/",
+      "https://www.torontopubliclibrary.ca/",
+      "https://www.ttc.ca/",
+      "https://www.thestar.com/",
+      "https://www.blogto.com/"
+    ]
+  },
+  "sites": [
+    {
+      "name": "City of Toronto",
+      "site": "www.toronto.ca",
+      "url": "https://www.toronto.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 91,
+      "third_party_domain_count": 8,
+      "third_party_domains": [
+        {
+          "site": "www.toronto.ca",
+          "domain": "www.gstatic.com",
+          "requests": 8
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "d.oracleinfinity.io",
+          "requests": 3
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "www.google.com",
+          "requests": 3
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "dc.oracleinfinity.io",
+          "requests": 2
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "c.oracleinfinity.io",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate-pa.googleapis.com",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate.google.com",
+          "requests": 1
+        },
+        {
+          "site": "www.toronto.ca",
+          "domain": "translate.googleapis.com",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Toronto Public Library",
+      "site": "www.torontopubliclibrary.ca",
+      "url": "https://www.torontopubliclibrary.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 98,
+      "third_party_domain_count": 17,
+      "third_party_domains": [
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "cdn-web-main.bibliocms.com",
+          "requests": 32
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "secure.syndetics.com",
+          "requests": 20
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "cdn-nerf.bibliocommons.com",
+          "requests": 12
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "cor-liv-cdn-static.bibliocommons.com",
+          "requests": 5
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "storage.googleapis.com",
+          "requests": 5
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "fonts.googleapis.com",
+          "requests": 4
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "cor-cdn-static.bibliocommons.com",
+          "requests": 3
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "tpl.ca",
+          "requests": 3
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 3
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "fonts.gstatic.com",
+          "requests": 2
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "analytics.google.com",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "chat.uniqueic.com",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "gateway.bibliocommons.com",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "notifier-configs.airbrake.io",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "www.google-analytics.com",
+          "requests": 1
+        },
+        {
+          "site": "www.torontopubliclibrary.ca",
+          "domain": "www.google.ca",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "TTC",
+      "site": "www.ttc.ca",
+      "url": "https://www.ttc.ca/",
+      "status": "ok",
+      "http_status": 200,
+      "note": "",
+      "email_filled": false,
+      "total_requests": 127,
+      "third_party_domain_count": 12,
+      "third_party_domains": [
+        {
+          "site": "www.ttc.ca",
+          "domain": "www.googletagmanager.com",
+          "requests": 3
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "o.clarity.ms",
+          "requests": 2
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "use.typekit.net",
+          "requests": 2
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "6084610.global.siteimproveanalytics.io",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "analytics.google.com",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "p.typekit.net",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "scripts.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "siteimproveanalytics.com",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "stats.g.doubleclick.net",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "ttcmapsapi-ewacfyffhjffhces.canadacentral-01.azurewebsites.net",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "www.clarity.ms",
+          "requests": 1
+        },
+        {
+          "site": "www.ttc.ca",
+          "domain": "www.google.ca",
+          "requests": 1
+        }
+      ],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "Toronto Star",
+      "site": "www.thestar.com",
+      "url": "https://www.thestar.com/",
+      "status": "blocked",
+      "http_status": 429,
+      "note": "HTTP 429",
+      "email_filled": false,
+      "total_requests": 1,
+      "third_party_domain_count": 0,
+      "third_party_domains": [],
+      "canary_hit_count": 0
+    },
+    {
+      "name": "BlogTO",
+      "site": "www.blogto.com",
+      "url": "https://www.blogto.com/",
+      "status": "blocked",
+      "http_status": 403,
+      "note": "HTTP 403",
+      "email_filled": false,
+      "total_requests": 1,
+      "third_party_domain_count": 0,
+      "third_party_domains": [],
+      "canary_hit_count": 0
+    }
+  ],
+  "findings": [],
+  "third_parties": [
+    {
+      "site": "www.toronto.ca",
+      "domain": "www.gstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 8
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "d.oracleinfinity.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "www.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "dc.oracleinfinity.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "c.oracleinfinity.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate-pa.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.toronto.ca",
+      "domain": "translate.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "cdn-web-main.bibliocms.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 32
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "secure.syndetics.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 20
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "cdn-nerf.bibliocommons.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 12
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "cor-liv-cdn-static.bibliocommons.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "storage.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 5
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "fonts.googleapis.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 4
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "cor-cdn-static.bibliocommons.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "tpl.ca",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "fonts.gstatic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "chat.uniqueic.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "gateway.bibliocommons.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "notifier-configs.airbrake.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "www.google-analytics.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.torontopubliclibrary.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "www.googletagmanager.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 3
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "o.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "use.typekit.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 2
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "6084610.global.siteimproveanalytics.io",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "analytics.google.com",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "p.typekit.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "scripts.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "siteimproveanalytics.com",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "stats.g.doubleclick.net",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "ttcmapsapi-ewacfyffhjffhces.canadacentral-01.azurewebsites.net",
+      "company": "Third party, not a listed broker",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "www.clarity.ms",
+      "company": "Microsoft Advertising / Bing",
+      "listed_broker": false,
+      "requests": 1
+    },
+    {
+      "site": "www.ttc.ca",
+      "domain": "www.google.ca",
+      "company": "Google (Analytics / Ads / DoubleClick)",
+      "listed_broker": false,
+      "requests": 1
+    }
+  ]
+}

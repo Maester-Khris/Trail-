@@ -1,0 +1,108 @@
+{
+  "testpage": {
+    "id": "testpage",
+    "name": "Local Tracker Test Page (Safe offline demo)",
+    "url": "/testpage/index.html",
+    "category": "Local demo"
+  },
+  "public_sites": [
+    {
+      "id": "indigo",
+      "name": "Indigo Books (verified SHA-256 leak)",
+      "url": "https://www.indigo.ca/",
+      "category": "Marketplaces & retail",
+      "approved": true
+    },
+    {
+      "id": "tentree",
+      "name": "Tentree Canada (verified base64 leak)",
+      "url": "https://www.tentree.ca/",
+      "category": "Marketplaces & retail",
+      "approved": true
+    },
+    {
+      "id": "kijiji-ca",
+      "name": "Kijiji Canada",
+      "url": "https://www.kijiji.ca/",
+      "category": "Marketplaces & retail",
+      "approved": true
+    },
+    {
+      "id": "kotn",
+      "name": "Kotn Toronto",
+      "url": "https://ca.kotn.com/",
+      "category": "Marketplaces & retail",
+      "approved": true
+    },
+    {
+      "id": "well-ca",
+      "name": "Well.ca",
+      "url": "https://well.ca/",
+      "category": "Marketplaces & retail",
+      "approved": true
+    },
+    {
+      "id": "cbc",
+      "name": "CBC",
+      "url": "https://www.cbc.ca/",
+      "category": "Streaming & media",
+      "approved": true
+    },
+    {
+      "id": "cbc-gem",
+      "name": "CBC Gem",
+      "url": "https://gem.cbc.ca/",
+      "category": "Streaming & media",
+      "approved": true
+    },
+    {
+      "id": "tubi",
+      "name": "Tubi",
+      "url": "https://tubitv.com/",
+      "category": "Streaming & media",
+      "approved": true
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify Web",
+      "url": "https://open.spotify.com/",
+      "category": "Streaming & media",
+      "approved": true
+    },
+    {
+      "id": "toronto",
+      "name": "City of Toronto",
+      "url": "https://www.toronto.ca/",
+      "category": "Toronto public",
+      "approved": true
+    },
+    {
+      "id": "tpl",
+      "name": "Toronto Public Library",
+      "url": "https://www.torontopubliclibrary.ca/",
+      "category": "Toronto public",
+      "approved": true
+    },
+    {
+      "id": "ttc",
+      "name": "TTC",
+      "url": "https://www.ttc.ca/",
+      "category": "Toronto public",
+      "approved": true
+    },
+    {
+      "id": "thestar",
+      "name": "Toronto Star (often blocks bots)",
+      "url": "https://www.thestar.com/",
+      "category": "Toronto public",
+      "approved": true
+    },
+    {
+      "id": "blogto",
+      "name": "BlogTO (often blocks bots)",
+      "url": "https://www.blogto.com/",
+      "category": "Toronto public",
+      "approved": true
+    }
+  ]
+}

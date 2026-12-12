@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Local Tracker Test Page — Trail Demo</title>
+  <style>
+    :root {
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --ink: #172c43;
+      --muted: #4b5e70;
+      --line: #d3e1ea;
+      --accent: #1553a0;
+      --warn-bg: #fff8e6;
+      --warn-line: #f0c36a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; }
+    .banner {
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      color: #6a4a00;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      border-radius: 10px;
+    }
+    .card {
+      padding: 22px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { color: var(--muted); margin: 0 0 16px; }
+    label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+    input[type="email"] {
+      width: 100%;
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 15px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      margin-bottom: 12px;
+    }
+    button {
+      padding: 10px 16px;
+      font: inherit;
+      font-weight: 650;
+      color: #fff;
+      background: var(--accent);
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .log {
+      margin-top: 16px;
+      padding: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      background: #f1f5f9;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="banner" role="note">
+      <strong>Safe local test page — made-up data only.</strong>
+      Simulated newsletter box for testing the leak finder. Nothing leaves this computer.
+    </div>
+
+    <section class="card">
+      <h1>Toronto Neighbourhood Digest (Test Page)</h1>
+      <p>
+        Type a made-up email address into the newsletter box below. Even before you click
+        Subscribe, a simulated third-party script hashes it (SHA-256) and sends a beacon to
+        <code>fake-tracker.localhost</code>.
+      </p>
+
+      <form id="newsletter-form" autocomplete="off">
+        <label for="newsletter-email">Newsletter email address</label>
+        <input
+          id="newsletter-email"
+          name="email"
+          type="email"
+          placeholder="sam.rivera@example.com"
+          autocomplete="off"
+        />
+        <button type="submit">Subscribe (demo)</button>
+      </form>
+
+      <div id="tracker-log" class="log" aria-live="polite">Waiting for email input...</div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var input = document.getElementById("newsletter-email");
+      var form = document.getElementById("newsletter-form");
+      var logEl = document.getElementById("tracker-log");
+      var lastSent = "";
+      var timer = null;
+
+      // Pure-JS SHA-256 fallback in case file:// disables crypto.subtle.
+      function sha256Fallback(ascii) {
+        function rightRotate(value, amount) {
+          return (value >>> amount) | (value << (32 - amount));
+        }
+        var mathPow = Math.pow;
+        var maxWord = mathPow(2, 32);
+        var lengthProperty = "length";
+        var i, j;
+        var result = "";
+        var words = [];
+        var asciiBitLength = ascii[lengthProperty] * 8;
+        var hash = [];
+        var k = [];
+        var primeCounter = 0;
+        var isComposite = {};
+        for (var candidate = 2; primeCounter < 64; candidate++) {
+          if (!isComposite[candidate]) {
+            for (i = 0; i < 313; i += candidate) {
+              isComposite[i] = candidate;
+            }
+            hash[primeCounter] = (mathPow(candidate, 0.5) * maxWord) | 0;
+            k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+          }
+        }
+        ascii += "\x80";
+        while (ascii[lengthProperty] % 64 - 56) ascii += "\x00";
+        for (i = 0; i < ascii[lengthProperty]; i++) {
+          j = ascii.charCodeAt(i);
+          words[i >> 2] |= j << ((3 - i) % 4) * 8;
+        }
+        words[words[lengthProperty]] = (asciiBitLength / maxWord) | 0;
+        words[words[lengthProperty]] = asciiBitLength;
+        for (j = 0; j < words[lengthProperty]; ) {
+          var w = words.slice(j, (j += 16));
+          var oldHash = hash;
+          hash = hash.slice(0, 8);
+          for (i = 0; i < 64; i++) {
+            var w15 = w[i - 15], w2 = w[i - 2];
+            var a = hash[0], e = hash[4];
+            var temp1 =
+              hash[7] +
+              (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25)) +
+              ((e & hash[5]) ^ (~e & hash[6])) +
+              k[i] +
+              (w[i] =
+                i < 16
+                  ? w[i]
+                  : (w[i - 16] +
+                      (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) +
+                      w[i - 7] +
+                      (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) |
+                    0);
+            var temp2 =
+              (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) +
+              ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+            hash = [(temp1 + temp2) | 0].concat(hash);
+            hash[4] = (hash[4] + temp1) | 0;
+          }
+          for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+        }
+        for (i = 0; i < 8; i++) {
+          for (j = 3; j + 1; j--) {
+            var b = (hash[i] >> (j * 8)) & 255;
+            result += (b < 16 ? 0 : "") + b.toString(16);
+          }
+        }
+        return result;
+      }
+
+      async function sha256Hex(text) {
+        if (window.crypto && window.crypto.subtle) {
+          var bytes = new TextEncoder().encode(text);
+          var digest = await window.crypto.subtle.digest("SHA-256", bytes);
+          return Array.from(new Uint8Array(digest))
+            .map(function (b) { return b.toString(16).padStart(2, "0"); })
+            .join("");
+        }
+        var utf8 = unescape(encodeURIComponent(text));
+        return sha256Fallback(utf8);
+      }
+
+      function trackerOrigin() {
+        if (location.protocol === "http:" || location.protocol === "https:") {
+          var port = location.port ? ":" + location.port : "";
+          return "http://fake-tracker.localhost" + port;
+        }
+        return "http://fake-tracker.localhost:8000";
+      }
+
+      async function sendLeakBeacon(rawEmail) {
+        var clean = (rawEmail || "").trim().toLowerCase();
+        if (!clean || clean.indexOf("@") < 1 || clean.indexOf(".", clean.indexOf("@")) < 0) {
+          return;
+        }
+        if (clean === lastSent) return;
+        lastSent = clean;
+
+        var hash = await sha256Hex(clean);
+        var beaconUrl = trackerOrigin() + "/track?em=" + encodeURIComponent(hash) + "&src=newsletter";
+        logEl.textContent = "Simulated tracker beacon sent:\nGET " + beaconUrl;
+        try {
+          fetch(beaconUrl, { mode: "no-cors", keepalive: true }).catch(function () {});
+        } catch (_e) {}
+      }
+
+      input.addEventListener("input", function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          sendLeakBeacon(input.value);
+        }, 120);
+      });
+
+      input.addEventListener("change", function () {
+        sendLeakBeacon(input.value);
+      });
+
+      input.addEventListener("blur", function () {
+        sendLeakBeacon(input.value);
+      });
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        sendLeakBeacon(input.value);
+        logEl.textContent += "\nForm submit prevented (demo only).";
+      });
+    })();
+  </script>
+</body>
+</html>
