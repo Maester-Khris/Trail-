@@ -1,0 +1,83 @@
+/* Visual integration for Trail. Load after ui/styles.css.
+   Navigation, scripts, data and server behavior remain unchanged. */
+:root {
+  --bg: #f5f8f5;
+  --ink: #112e43;
+  --muted: #415b67;
+  --line: #d3e5df;
+  --accent: #124d78;
+  --accent-dark: #0b3d5c;
+  --surface-subtle: #f3f8f5;
+}
+body { background: var(--bg); }
+.home-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-height: 370px;
+  margin-bottom: 18px;
+  padding: clamp(30px, 5vw, 62px) 340px clamp(30px, 5vw, 62px) clamp(30px, 5vw, 62px);
+  overflow: hidden;
+  border-radius: 24px;
+  background: #153d50;
+  color: #fff;
+}
+.home-hero > div:first-child { position: relative; z-index: 1; min-width: 0; }
+.home-hero h1 { max-width: 15ch; color: #fff; font-size: clamp(38px, 5vw, 62px); line-height: 1.05; letter-spacing: -.045em; }
+.home-hero .kicker { color: #b7ebd3; }
+.home-hero .lede, .home-hero .muted { color: #e1f0ed; }
+.home-hero a:not(.btn) { color: #c5f3df; }
+.home-hero .btn-primary { background: #bcefd8; border-color: #bcefd8; color: #123b43; }
+.home-hero .btn-primary:hover:not(:disabled) { background: #e2fff0; border-color: #e2fff0; color: #123b43; }
+.home-hero :focus-visible { outline-color: #fff; }
+
+/* The existing evidence chain remains in the accessibility tree and is
+   shown in the report; hiding this repeated home-page diagram is visual only. */
+.home-hero .hero-diagram {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The circle is decorative; the existing evidence text remains accessible. */
+.home-hero .maedeh-hero-art {
+  position: absolute;
+  right: 42px;
+  top: 50%;
+  width: 260px;
+  height: 260px;
+  transform: translateY(-50%) scale(.86);
+  border: 1px solid rgba(221, 244, 255, .18);
+  border-radius: 50%;
+  background: rgba(210, 238, 255, .09);
+  pointer-events: none;
+}
+.maedeh-orbit { position: absolute; inset: 25px; border: 1px solid rgba(210, 235, 255, .5); border-radius: 50%; }
+.maedeh-orbit-inner { inset: 60px; border-color: rgba(210, 235, 255, .32); }
+.maedeh-art-core { position: absolute; inset: 86px; display: grid; place-content: center; border-radius: 50%; background: #b6f0dd; color: #10354b; box-shadow: 0 0 0 12px rgba(182, 240, 221, .1); text-align: center; font-size: 13px; font-weight: 700; line-height: 1.15; }
+.maedeh-art-dot { position: absolute; width: 20px; height: 20px; border: 4px solid #234f78; border-radius: 50%; }
+.maedeh-dot-one { top: 26px; left: 60px; background: #e98970; }
+.maedeh-dot-two { top: 115px; right: 15px; background: #4b9f89; }
+.maedeh-dot-three { bottom: 25px; left: 85px; background: #e4a73d; }
+.maedeh-art-label { position: absolute; padding: 5px 9px; border-radius: 999px; background: #fff; color: #123b5d; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.maedeh-label-one { top: 36px; right: -10px; }
+.maedeh-label-two { top: 115px; left: -18px; }
+.maedeh-label-three { right: -10px; bottom: 34px; background: #b6f0dd; }
+
+/* Apply the report's card treatment to Nk's existing dynamic findings. */
+#findings-list .flat-row { margin: 14px 0; padding: 20px; border: 1px solid #d3e5df; border-radius: 15px; background: #fff; }
+#findings-list .chain-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; padding: 0; background: transparent; }
+#findings-list .chain-cell { grid-column: span 2; min-width: 0; padding: 14px; border: 1px solid #d3e5df; border-radius: 12px; background: #f5f8f5; overflow-wrap: anywhere; }
+#findings-list .chain-cell:nth-child(n+4) { grid-column: span 3; }
+#findings-list .evidence-line { border-radius: 5px; background: #f5f8f5; }
+@media (max-width: 760px) {
+  .home-hero { min-height: 0; padding: 30px 24px 275px; }
+  .home-hero .maedeh-hero-art { top: auto; right: 50%; bottom: 8px; transform: translateX(50%) scale(.72); }
+  #findings-list .chain-grid { grid-template-columns: 1fr; }
+  #findings-list .chain-cell, #findings-list .chain-cell:nth-child(n+4) { grid-column: auto; }
+}
